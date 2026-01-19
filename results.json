@@ -1,0 +1,391 @@
+{
+  "status": "SUCCESS",
+  "bronze_records": 10128,
+  "silver_records": 10128,
+  "gold_records": 10127,
+  "quarantine_records": 1,
+  "validation_results": {
+    "total_tests": 7,
+    "tests_passed": 6,
+    "tests_failed": 1,
+    "total_records": 10128,
+    "valid_records": 10127,
+    "invalid_records": 1,
+    "valid_percentage": 99.99,
+    "test_results": [
+      {
+        "test": "NOT_NULL",
+        "column": "id",
+        "description": "ID must not be null",
+        "passed": "True",
+        "null_count": 0,
+        "total_records": 10128,
+        "null_percentage": 0.0
+      },
+      {
+        "test": "NOT_NULL",
+        "column": "text",
+        "description": "Text must not be null",
+        "passed": "True",
+        "null_count": 0,
+        "total_records": 10128,
+        "null_percentage": 0.0
+      },
+      {
+        "test": "NOT_NULL",
+        "column": "date",
+        "description": "Date must not be null",
+        "passed": "True",
+        "null_count": 0,
+        "total_records": 10128,
+        "null_percentage": 0.0
+      },
+      {
+        "test": "UNIQUE",
+        "column": "id",
+        "description": "IDs must be unique",
+        "passed": "True",
+        "duplicate_count": 0,
+        "total_records": 10128,
+        "unique_values": 10128,
+        "duplicate_percentage": 0.0
+      },
+      {
+        "test": "NO_DUPLICATE_IDS",
+        "column": "id",
+        "description": "No duplicate IDs allowed",
+        "passed": "True",
+        "duplicate_id_count": 0,
+        "total_records": 10128,
+        "duplicate_percentage": 0.0
+      },
+      {
+        "test": "NO_FUTURE_DATES",
+        "column": "date",
+        "description": "No future dates allowed",
+        "passed": "True",
+        "future_date_count": 0,
+        "total_records": 10128,
+        "future_date_percentage": 0.0,
+        "threshold_date": "2026-01-20T11:43:04.024161+00:00"
+      },
+      {
+        "test": "TEXT_LENGTH",
+        "column": "text",
+        "description": "Text length must be between 1 and 10000 chars",
+        "passed": "False",
+        "invalid_length_count": 1,
+        "total_records": 10128,
+        "invalid_percentage": 0.01,
+        "min_length": 1,
+        "max_length": 10000,
+        "avg_length": 234.3,
+        "min_actual": 12,
+        "max_actual": 24136
+      }
+    ]
+  },
+  "metrics": {
+    "tweets_per_user": [
+      {
+        "username": "pueblopatriota",
+        "tweet_count": 1179
+      },
+      {
+        "username": "TribunaLibreES",
+        "tweet_count": 811
+      },
+      {
+        "username": "EmmaRincon",
+        "tweet_count": 736
+      },
+      {
+        "username": "dastansullivanx",
+        "tweet_count": 730
+      },
+      {
+        "username": "CapitanBitcoin",
+        "tweet_count": 649
+      },
+      {
+        "username": "LaMadreDeSatan",
+        "tweet_count": 630
+      },
+      {
+        "username": "CisneNegro2Q22",
+        "tweet_count": 445
+      },
+      {
+        "username": "yocontratodo",
+        "tweet_count": 431
+      },
+      {
+        "username": "Capitana_espana",
+        "tweet_count": 422
+      },
+      {
+        "username": "egtegain",
+        "tweet_count": 356
+      },
+      {
+        "username": "laquefaltaba10",
+        "tweet_count": 335
+      },
+      {
+        "username": "YasujiroOficial",
+        "tweet_count": 329
+      },
+      {
+        "username": "VirginiaSanroma",
+        "tweet_count": 326
+      },
+      {
+        "username": "herqles_es",
+        "tweet_count": 315
+      },
+      {
+        "username": "RusiaInforma",
+        "tweet_count": 311
+      },
+      {
+        "username": "Edgar___es",
+        "tweet_count": 279
+      },
+      {
+        "username": "ElOjoEn",
+        "tweet_count": 276
+      },
+      {
+        "username": "ModoAlt",
+        "tweet_count": 269
+      },
+      {
+        "username": "Pacto_Secreto",
+        "tweet_count": 215
+      },
+      {
+        "username": "Doct_Tricornio",
+        "tweet_count": 166
+      },
+      {
+        "username": "terra_cremada",
+        "tweet_count": 135
+      },
+      {
+        "username": "ToroenReposo",
+        "tweet_count": 118
+      },
+      {
+        "username": "pentagonoesp",
+        "tweet_count": 90
+      },
+      {
+        "username": "CFBotonesNegros",
+        "tweet_count": 70
+      },
+      {
+        "username": "Agenda2030_",
+        "tweet_count": 67
+      },
+      {
+        "username": "LRsecreta",
+        "tweet_count": 60
+      },
+      {
+        "username": "FAsintomatico",
+        "tweet_count": 57
+      },
+      {
+        "username": "Sepa_mass",
+        "tweet_count": 56
+      },
+      {
+        "username": "COTOMATAMOROS_1",
+        "tweet_count": 53
+      },
+      {
+        "username": "Bilkenau",
+        "tweet_count": 41
+      },
+      {
+        "username": "DisidenteActivo",
+        "tweet_count": 32
+      },
+      {
+        "username": "MalvadaLiberal",
+        "tweet_count": 30
+      },
+      {
+        "username": "Walt_kowalski21",
+        "tweet_count": 25
+      },
+      {
+        "username": "lunaluneralu",
+        "tweet_count": 22
+      },
+      {
+        "username": "lorena3afrodita",
+        "tweet_count": 12
+      },
+      {
+        "username": "ivstitia1",
+        "tweet_count": 11
+      },
+      {
+        "username": "CasiDios2",
+        "tweet_count": 7
+      },
+      {
+        "username": "JefeHispano",
+        "tweet_count": 7
+      },
+      {
+        "username": "principeliberal",
+        "tweet_count": 7
+      },
+      {
+        "username": "Al_otro_lado_",
+        "tweet_count": 5
+      },
+      {
+        "username": "LanoUnai",
+        "tweet_count": 4
+      },
+      {
+        "username": "LibertarioCuba2",
+        "tweet_count": 4
+      },
+      {
+        "username": "pancartasamar",
+        "tweet_count": 2
+      },
+      {
+        "username": "PadreEmerito",
+        "tweet_count": 1
+      },
+      {
+        "username": "anaqtella",
+        "tweet_count": 1
+      }
+    ],
+    "tweets_per_country": [
+      {
+        "country": "",
+        "tweet_count": 6159
+      },
+      {
+        "country": "España",
+        "tweet_count": 2140
+      },
+      {
+        "country": "EEUU",
+        "tweet_count": 1384
+      },
+      {
+        "country": "Russia",
+        "tweet_count": 311
+      },
+      {
+        "country": "Francia",
+        "tweet_count": 66
+      },
+      {
+        "country": "Malaysia",
+        "tweet_count": 53
+      },
+      {
+        "country": "Venezuela",
+        "tweet_count": 12
+      },
+      {
+        "country": "Reino Unido",
+        "tweet_count": 2
+      }
+    ],
+    "sentiment_distribution": [
+      {
+        "sentiment": "OBJECTIVE",
+        "count": 8368,
+        "percentage": 82.63
+      },
+      {
+        "sentiment": "NEGATIVE",
+        "count": 1559,
+        "percentage": 15.39
+      },
+      {
+        "sentiment": "POSITIVE",
+        "count": 200,
+        "percentage": 1.97
+      }
+    ],
+    "content_with_links": {
+      "count": 6237,
+      "percentage": 61.59
+    },
+    "content_with_media": {
+      "count": 2060,
+      "percentage": 20.34
+    },
+    "duplicate_texts": {
+      "total_duplicates": 113,
+      "total_duplicate_tweets": 302,
+      "most_common": {
+        "BUENOS DÍAS A TODOS!\n\nINFORMAROS QUE DE NUEVO HE SUFRIDO EL CUARTO ARRESTO ILEGAL CUANDO ESTABA REALIZANDO EL CAMINO DE SANTIAGO EN LA PRIMERA ETAPA EN UNA SUBIDA ME DETUVIERON DOS CRIMINALES DE LA GUARDIA CIVIL, ME ARRESTARON ILEGALMENTE Y HAN VIOLADO TODOS MIS DERECHOS CONSTITUCIONALES FUNDAMENTALES. \n\nTENED MUCHO CUIDADO CON LA GUARDIA CIVIL EN ESPAÑA PORQUE NO ESTÁN POR EL PUEBLO NI POR LOS CIUDADANOS.\n\nDE NUEVO PREVARICANDO, MINTIENDO, ENGAÑANDO Y LO MÁS GRAVE HACIENDO INFORMES FALSOS.\n\nASÍ ES COMO SE GANAN LA VIDA ESTOS CRIMINALES!\n\nDE NUEVO UNA REQUISITORIA QUE NO EXISTE Y LO QUE ESTAN HACIENDO ES TAPAR Y OCULTAR ABSOLUTAMENTE TODO!\n\nDE NUEVO LOS DE CIUDAD RODRIGO Y LA JUEZA MARÍA DEL PILAR PREVARICANDO QUE FUE SANCIONADA POR EL SUPREMO POR OTROS ARRESTOS ILEGALES Y SIGUE ACTÚANDO DE MANERA ILEGAL Y CRIMINAL. \n\nES UNA MAFIA TODO! \n\nASÍ SE GANAN LA VIDA TODA LA MAFIA JUDICIAL, MAFIA POLICIAL Y POLÍTICA. \n\nMUY GRAVE TODO!": 13,
+        "Arrestan ilegalmente por cuarta vez a Mery, en esta ocasión cuando iniciaba el camino de Santiago.\n\nSu delito?\n\nDenunciar corrupción sistémica de políticos, jueves y policias (especialmente Guardia Civil) en su canal telegram Las Cloacas de Ciudad Rodrigo. \n\nMirad que hilo de desvergüenza y acoso total... mirad...": 13,
+        "RECORDARLES A LOS PIOJOS DEL ESTADO: GUARDIA CIVIL Y POLICÍA LOCAL DE CIUDAD RODRIGO Y AL RESTO:\n\nArtículo 14 y 20 de la CONSTITUCIÓN ESPAÑOLA\n\nDIRECTIVA EUROPEA 1937/2019\n\nSe les olvida a los mafiosos funcionarios del estado que existen derechos y directiva europea y se saltan las leyes como los saltamontes cuando escapan.\n\nTodos los derechos violados!\n\nJUEZA criminal y corrupta prevaricando y haciendo negocio con sinvergüenzas de ciudad rodrigo y los que no son de ciudad rodrigo, Maria del Pilar y que encima está denunciada, hay grabaciones y lo archivan todo.\n\n@LasCloacasdeCiudadRodrigo": 12,
+        "https://t.co/PZNxacX1GZ\n\nPasaros por este perfil en Twitter y veréis comentarios donde la gente se está quitando la venda de los ojos por la policía, sea cual sea...\n\nSe meten con los más pequeños y ahora es ILEGAL hacer pompitas de jabón... y a los ilegales en barquitos entrando ilegalmente a nuestro país...\n\nLamentable..\n\n@LasCloacasdeCiudadRodrigo": 8,
+        "Más en nuestro canal de Telegram: https://t.me/herQles": 7
+      }
+    },
+    "text_statistics": {
+      "avg_original_length": 231.94,
+      "avg_clean_length": 180.65,
+      "min_length": 12,
+      "max_length": 4417,
+      "median_length": 210
+    },
+    "top_negative_users": [
+      {
+        "username": "pueblopatriota",
+        "negative_count": 162
+      },
+      {
+        "username": "dastansullivanx",
+        "negative_count": 159
+      },
+      {
+        "username": "TribunaLibreES",
+        "negative_count": 127
+      },
+      {
+        "username": "EmmaRincon",
+        "negative_count": 117
+      },
+      {
+        "username": "CapitanBitcoin",
+        "negative_count": 114
+      },
+      {
+        "username": "CisneNegro2Q22",
+        "negative_count": 80
+      },
+      {
+        "username": "laquefaltaba10",
+        "negative_count": 78
+      },
+      {
+        "username": "LaMadreDeSatan",
+        "negative_count": 69
+      },
+      {
+        "username": "YasujiroOficial",
+        "negative_count": 65
+      },
+      {
+        "username": "VirginiaSanroma",
+        "negative_count": 63
+      }
+    ]
+  }
+}
